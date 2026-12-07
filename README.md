@@ -1,15 +1,20 @@
 # 🌐 Client-Server Architecture & How Connections Are Established
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C7FF&center=true&vCenter=true&width=800&lines=Understanding+Client-Server+Architecture;How+the+Internet+Actually+Works;DNS+%7C+TCP+%7C+TLS+%7C+HTTP;From+Browser+to+Backend+and+Back](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=800\&lines=Understanding+Client-Server+Architecture;How+the+Internet+Actually+Works;DNS+%7C+TCP+%7C+TLS+%7C+HTTP;From+Browser+to+Backend+and+Back)!" alt="Animated typing header" />
-\</p>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C7FF&center=true&vCenter=true&width=800&lines=Understanding+Client-Server+Architecture;How+the+Internet+Actually+Works;DNS+%7C+TCP+%7C+TLS+%7C+HTTP;From+Browser+to+Backend+and+Back"
+    alt="Animated typing header"
+  />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Computer%20Networks-blue?style=for-the-badge&logo=cisco](https://img.shields.io/badge/Domain-Computer%20Networks-blue?style=for-the-badge\&logo=cisco)" />
-&#x20; \<img src="[https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Networking-orange?style=for-the-badge](https://img.shields.io/badge/Focus-Networking-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Protocols-TCP%20%7C%20UDP%20%7C%20HTTP-purple?style=for-the-badge](https://img.shields.io/badge/Protocols-TCP%20%7C%20UDP%20%7C%20HTTP-purple?style=for-the-badge)" />
-\</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Domain-Computer%20Networks-blue?style=for-the-badge&logo=cisco" alt="Computer Networks" />
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge" alt="Beginner to Advanced" />
+  <img src="https://img.shields.io/badge/Focus-Networking-orange?style=for-the-badge" alt="Networking" />
+  <img src="https://img.shields.io/badge/Protocols-TCP%20%7C%20UDP%20%7C%20HTTP-purple?style=for-the-badge" alt="Networking Protocols" />
+</p>
 
 ---
 
