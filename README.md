@@ -1,6 +1,5 @@
 # 🌐 Client-Server Architecture & How Connections Are Established
 
-\<p align="center">
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C7FF&center=true&vCenter=true&width=800&lines=Understanding+Client-Server+Architecture;How+the+Internet+Actually+Works;DNS+%7C+TCP+%7C+TLS+%7C+HTTP;From+Browser+to+Backend+and+Back"
